@@ -128,7 +128,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.dep.outputs.page_url }}
+      url: ${{ steps.dep.outputs.page_url || steps.dep2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -137,5 +137,27 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: web
+
+      # Nasazení se zkouší dvakrát. 15. 12. 2026 spadlo na tom, že
+      # deploy-pages hlásil "Found 0 artifact(s)" hned po úspěšném nahrání,
+      # tedy na zpoždění konzistence Actions API. Stejný commit prošel při
+      # ručním opakování bez jediné změny. Prognóza se mezitím devět dní
+      # počítala a commitovala, ale na web se nedostala, protože červený
+      # workflow nikomu nic neřekl.
       - id: dep
         uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Druhý pokus o nasazení
+        id: dep2
+        if: steps.dep.outcome == 'failure'
+        uses: actions/deploy-pages@v5
+
+      # Zelené nasazení ještě neznamená, že web opravdu ukazuje novou
+      # prognózu. Tohle porovná datum v nasazeném latest.json s tím v repu.
+      # Registr vstupních řad hlídá, co nám přichází; tenhle krok hlídá,
+      # co z nás odchází.
+      # python3, ne python: tenhle job nemá setup-python a na Ubuntu je
+      # jistý jen python3. Skript vystačí se standardní knihovnou.
+      - name: Kontrola, že web opravdu ukazuje novou prognózu
+        run: python3 .github/scripts/check_deployed.py
