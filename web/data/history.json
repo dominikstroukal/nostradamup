@@ -14,15 +14,15 @@
  },
  {
   "vintage": "2026-Q4",
-  "generated": "2026-12-21",
+  "generated": "2026-12-28",
   "headline": {
-   "inflace_1y": 2.64,
-   "inflace_3y": 2.66,
+   "inflace_1y": 2.67,
+   "inflace_3y": 2.63,
    "cil": 2.0,
-   "hdp_1y": 1.78,
+   "hdp_1y": 1.69,
    "repo_1y": 4.0,
    "ukotvenost": "nad cílem",
-   "ukotvenost_odchylka": 0.7
+   "ukotvenost_odchylka": 0.6
   }
  }
 ]

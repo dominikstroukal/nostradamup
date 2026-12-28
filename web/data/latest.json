@@ -1,8 +1,8 @@
 {
  "meta": {
   "vintage": "2026-Q4",
-  "generated": "2026-12-21",
-  "generated_ts": "2026-12-21T13:58:33",
+  "generated": "2026-12-28",
+  "generated_ts": "2026-12-28T15:18:29",
   "horizon_quarters": 12,
   "model": "NOSTRADAMUP",
   "institution": "Metropolitní univerzita Praha",
@@ -22,13 +22,13 @@
   "swap_spread": 0.0
  },
  "headline": {
-  "inflace_1y": 2.64,
-  "inflace_3y": 2.66,
+  "inflace_1y": 2.67,
+  "inflace_3y": 2.63,
   "cil": 2.0,
-  "hdp_1y": 1.78,
+  "hdp_1y": 1.69,
   "repo_1y": 4.0,
   "ukotvenost": "nad cílem",
-  "ukotvenost_odchylka": 0.7
+  "ukotvenost_odchylka": 0.6
  },
  "annual": {
   "years": [
@@ -47,7 +47,7 @@
      "2025": 2.6,
      "2026": 1.8,
      "2027": 1.7,
-     "2028": 1.6
+     "2028": 1.5
     },
     "mf": {
      "2026": 1.7,
@@ -63,7 +63,7 @@
      "2025": 2.5,
      "2026": 2.3,
      "2027": 2.6,
-     "2028": 2.6
+     "2028": 2.5
     },
     "mf": {
      "2026": 2.1,
@@ -95,7 +95,7 @@
      "2025": 6.6,
      "2026": 7.3,
      "2027": 6.4,
-     "2028": 5.9
+     "2028": 6.0
     }
    },
    {
@@ -117,8 +117,8 @@
     "dec": 2,
     "values": {
      "2025": 3.6,
-     "2026": 3.71,
-     "2027": 3.95,
+     "2026": 3.72,
+     "2027": 3.94,
      "2028": 3.73
     }
    },
@@ -547,98 +547,98 @@
     {
      "date": "2026-10-01",
      "median": 0.1,
-     "lower_50": -0.153,
-     "upper_50": 1.161,
-     "lower_90": -1.112,
-     "upper_90": 2.018
+     "lower_50": -0.138,
+     "upper_50": 1.165,
+     "lower_90": -1.082,
+     "upper_90": 2.062
     },
     {
      "date": "2027-01-01",
-     "median": 0.396,
-     "lower_50": -0.218,
-     "upper_50": 1.026,
-     "lower_90": -1.184,
-     "upper_90": 1.968
+     "median": 0.384,
+     "lower_50": -0.244,
+     "upper_50": 1.04,
+     "lower_90": -1.117,
+     "upper_90": 1.987
     },
     {
      "date": "2027-04-01",
-     "median": 0.519,
-     "lower_50": -0.177,
-     "upper_50": 1.138,
-     "lower_90": -1.128,
-     "upper_90": 2.006
+     "median": 0.414,
+     "lower_50": -0.24,
+     "upper_50": 1.057,
+     "lower_90": -1.14,
+     "upper_90": 2.039
     },
     {
      "date": "2027-07-01",
-     "median": 0.464,
-     "lower_50": -0.216,
-     "upper_50": 1.123,
-     "lower_90": -1.17,
-     "upper_90": 2.085
+     "median": 0.433,
+     "lower_50": -0.22,
+     "upper_50": 1.082,
+     "lower_90": -1.159,
+     "upper_90": 2.055
     },
     {
      "date": "2027-10-01",
-     "median": 0.458,
-     "lower_50": -0.177,
-     "upper_50": 1.086,
-     "lower_90": -1.088,
-     "upper_90": 2.057
+     "median": 0.412,
+     "lower_50": -0.191,
+     "upper_50": 1.046,
+     "lower_90": -1.123,
+     "upper_90": 1.959
     },
     {
      "date": "2028-01-01",
-     "median": 0.444,
-     "lower_50": -0.193,
-     "upper_50": 1.087,
-     "lower_90": -1.1,
-     "upper_90": 1.972
-    },
-    {
-     "date": "2028-04-01",
-     "median": 0.386,
-     "lower_50": -0.222,
-     "upper_50": 1.061,
-     "lower_90": -1.168,
-     "upper_90": 1.938
-    },
-    {
-     "date": "2028-07-01",
-     "median": 0.447,
-     "lower_50": -0.199,
-     "upper_50": 1.099,
-     "lower_90": -1.235,
+     "median": 0.401,
+     "lower_50": -0.253,
+     "upper_50": 1.053,
+     "lower_90": -1.164,
      "upper_90": 2.064
     },
     {
-     "date": "2028-10-01",
-     "median": 0.451,
-     "lower_50": -0.19,
-     "upper_50": 1.064,
-     "lower_90": -1.133,
+     "date": "2028-04-01",
+     "median": 0.408,
+     "lower_50": -0.196,
+     "upper_50": 1.096,
+     "lower_90": -1.113,
      "upper_90": 2.006
     },
     {
+     "date": "2028-07-01",
+     "median": 0.467,
+     "lower_50": -0.189,
+     "upper_50": 1.115,
+     "lower_90": -1.17,
+     "upper_90": 2.094
+    },
+    {
+     "date": "2028-10-01",
+     "median": 0.432,
+     "lower_50": -0.223,
+     "upper_50": 1.069,
+     "lower_90": -1.207,
+     "upper_90": 2.028
+    },
+    {
      "date": "2029-01-01",
-     "median": 0.425,
-     "lower_50": -0.21,
-     "upper_50": 1.059,
-     "lower_90": -1.131,
-     "upper_90": 2.012
+     "median": 0.455,
+     "lower_50": -0.209,
+     "upper_50": 1.132,
+     "lower_90": -1.178,
+     "upper_90": 2.069
     },
     {
      "date": "2029-04-01",
-     "median": 0.411,
-     "lower_50": -0.233,
-     "upper_50": 1.056,
-     "lower_90": -1.161,
-     "upper_90": 1.967
+     "median": 0.465,
+     "lower_50": -0.219,
+     "upper_50": 1.099,
+     "lower_90": -1.163,
+     "upper_90": 2.045
     },
     {
      "date": "2029-07-01",
-     "median": 0.465,
-     "lower_50": -0.148,
+     "median": 0.467,
+     "lower_50": -0.167,
      "upper_50": 1.119,
-     "lower_90": -1.123,
-     "upper_90": 2.02
+     "lower_90": -1.103,
+     "upper_90": 2.006
     }
    ]
   },
@@ -748,99 +748,99 @@
    "forecast": [
     {
      "date": "2026-10-01",
-     "median": 1.657,
-     "lower_50": 0.834,
-     "upper_50": 2.538,
-     "lower_90": -0.451,
-     "upper_90": 3.7
+     "median": 1.613,
+     "lower_50": 0.817,
+     "upper_50": 2.52,
+     "lower_90": -0.476,
+     "upper_90": 3.696
     },
     {
      "date": "2027-01-01",
-     "median": 1.733,
-     "lower_50": 0.666,
-     "upper_50": 2.833,
-     "lower_90": -0.912,
-     "upper_90": 4.337
+     "median": 1.669,
+     "lower_50": 0.673,
+     "upper_50": 2.752,
+     "lower_90": -0.842,
+     "upper_90": 4.202
     },
     {
      "date": "2027-04-01",
-     "median": 1.749,
-     "lower_50": 0.654,
-     "upper_50": 2.94,
-     "lower_90": -0.984,
-     "upper_90": 4.456
+     "median": 1.709,
+     "lower_50": 0.624,
+     "upper_50": 2.814,
+     "lower_90": -0.967,
+     "upper_90": 4.393
     },
     {
      "date": "2027-07-01",
-     "median": 1.777,
-     "lower_50": 0.668,
-     "upper_50": 2.856,
-     "lower_90": -1.069,
-     "upper_90": 4.421
+     "median": 1.693,
+     "lower_50": 0.658,
+     "upper_50": 2.852,
+     "lower_90": -1.15,
+     "upper_90": 4.44
     },
     {
      "date": "2027-10-01",
-     "median": 1.678,
-     "lower_50": 0.602,
-     "upper_50": 2.86,
-     "lower_90": -1.035,
-     "upper_90": 4.556
+     "median": 1.667,
+     "lower_50": 0.527,
+     "upper_50": 2.767,
+     "lower_90": -1.079,
+     "upper_90": 4.387
     },
     {
      "date": "2028-01-01",
-     "median": 1.648,
-     "lower_50": 0.524,
-     "upper_50": 2.762,
-     "lower_90": -1.117,
-     "upper_90": 4.476
+     "median": 1.593,
+     "lower_50": 0.445,
+     "upper_50": 2.649,
+     "lower_90": -1.181,
+     "upper_90": 4.308
     },
     {
      "date": "2028-04-01",
-     "median": 1.621,
-     "lower_50": 0.444,
-     "upper_50": 2.71,
-     "lower_90": -1.302,
-     "upper_90": 4.26
+     "median": 1.444,
+     "lower_50": 0.333,
+     "upper_50": 2.625,
+     "lower_90": -1.177,
+     "upper_90": 4.251
     },
     {
      "date": "2028-07-01",
-     "median": 1.529,
-     "lower_50": 0.407,
-     "upper_50": 2.647,
-     "lower_90": -1.218,
-     "upper_90": 4.203
+     "median": 1.397,
+     "lower_50": 0.289,
+     "upper_50": 2.531,
+     "lower_90": -1.266,
+     "upper_90": 4.374
     },
     {
      "date": "2028-10-01",
-     "median": 1.562,
-     "lower_50": 0.454,
-     "upper_50": 2.733,
-     "lower_90": -1.11,
-     "upper_90": 4.212
+     "median": 1.411,
+     "lower_50": 0.37,
+     "upper_50": 2.582,
+     "lower_90": -1.314,
+     "upper_90": 4.233
     },
     {
      "date": "2029-01-01",
-     "median": 1.634,
-     "lower_50": 0.489,
-     "upper_50": 2.713,
-     "lower_90": -1.162,
-     "upper_90": 4.27
+     "median": 1.457,
+     "lower_50": 0.379,
+     "upper_50": 2.609,
+     "lower_90": -1.285,
+     "upper_90": 4.282
     },
     {
      "date": "2029-04-01",
-     "median": 1.629,
-     "lower_50": 0.494,
-     "upper_50": 2.691,
-     "lower_90": -1.097,
-     "upper_90": 4.357
+     "median": 1.508,
+     "lower_50": 0.4,
+     "upper_50": 2.712,
+     "lower_90": -1.17,
+     "upper_90": 4.306
     },
     {
      "date": "2029-07-01",
-     "median": 1.624,
-     "lower_50": 0.492,
-     "upper_50": 2.765,
-     "lower_90": -1.02,
-     "upper_90": 4.472
+     "median": 1.604,
+     "lower_50": 0.455,
+     "upper_50": 2.766,
+     "lower_90": -1.178,
+     "upper_90": 4.276
     }
    ]
   },
@@ -950,115 +950,115 @@
    "forecast": [
     {
      "date": "2026-04-01",
-     "median": 7.099,
-     "lower_50": 6.363,
-     "upper_50": 7.847,
-     "lower_90": 5.162,
-     "upper_90": 8.946
+     "median": 7.175,
+     "lower_50": 6.413,
+     "upper_50": 7.925,
+     "lower_90": 5.362,
+     "upper_90": 8.98
     },
     {
      "date": "2026-07-01",
-     "median": 7.177,
-     "lower_50": 6.316,
-     "upper_50": 7.99,
-     "lower_90": 5.062,
-     "upper_90": 9.134
+     "median": 7.094,
+     "lower_50": 6.37,
+     "upper_50": 7.921,
+     "lower_90": 5.202,
+     "upper_90": 9.168
     },
     {
      "date": "2026-10-01",
-     "median": 6.741,
-     "lower_50": 5.879,
-     "upper_50": 7.676,
-     "lower_90": 4.653,
-     "upper_90": 8.947
+     "median": 6.752,
+     "lower_50": 5.856,
+     "upper_50": 7.66,
+     "lower_90": 4.623,
+     "upper_90": 9.005
     },
     {
      "date": "2027-01-01",
-     "median": 6.627,
-     "lower_50": 5.674,
-     "upper_50": 7.581,
-     "lower_90": 4.334,
-     "upper_90": 9.0
+     "median": 6.621,
+     "lower_50": 5.686,
+     "upper_50": 7.525,
+     "lower_90": 4.322,
+     "upper_90": 8.835
     },
     {
      "date": "2027-04-01",
-     "median": 6.445,
-     "lower_50": 5.426,
-     "upper_50": 7.453,
-     "lower_90": 4.022,
-     "upper_90": 8.833
+     "median": 6.391,
+     "lower_50": 5.472,
+     "upper_50": 7.404,
+     "lower_90": 4.083,
+     "upper_90": 8.876
     },
     {
      "date": "2027-07-01",
-     "median": 6.292,
-     "lower_50": 5.312,
-     "upper_50": 7.328,
-     "lower_90": 3.875,
-     "upper_90": 8.762
+     "median": 6.296,
+     "lower_50": 5.279,
+     "upper_50": 7.235,
+     "lower_90": 3.883,
+     "upper_90": 8.676
     },
     {
      "date": "2027-10-01",
-     "median": 6.154,
-     "lower_50": 5.136,
-     "upper_50": 7.216,
-     "lower_90": 3.609,
-     "upper_90": 8.726
+     "median": 6.178,
+     "lower_50": 5.15,
+     "upper_50": 7.209,
+     "lower_90": 3.565,
+     "upper_90": 8.663
     },
     {
      "date": "2028-01-01",
-     "median": 6.053,
-     "lower_50": 5.02,
-     "upper_50": 7.118,
-     "lower_90": 3.577,
-     "upper_90": 8.555
+     "median": 6.136,
+     "lower_50": 5.066,
+     "upper_50": 7.079,
+     "lower_90": 3.57,
+     "upper_90": 8.562
     },
     {
      "date": "2028-04-01",
-     "median": 5.974,
-     "lower_50": 4.967,
-     "upper_50": 6.993,
-     "lower_90": 3.413,
-     "upper_90": 8.596
+     "median": 6.049,
+     "lower_50": 5.021,
+     "upper_50": 7.045,
+     "lower_90": 3.434,
+     "upper_90": 8.478
     },
     {
      "date": "2028-07-01",
-     "median": 5.901,
-     "lower_50": 4.818,
-     "upper_50": 6.879,
-     "lower_90": 3.323,
-     "upper_90": 8.434
+     "median": 5.888,
+     "lower_50": 4.858,
+     "upper_50": 6.96,
+     "lower_90": 3.417,
+     "upper_90": 8.572
     },
     {
      "date": "2028-10-01",
-     "median": 5.825,
-     "lower_50": 4.809,
-     "upper_50": 6.916,
-     "lower_90": 3.232,
-     "upper_90": 8.351
+     "median": 5.88,
+     "lower_50": 4.816,
+     "upper_50": 6.876,
+     "lower_90": 3.341,
+     "upper_90": 8.472
     },
     {
      "date": "2029-01-01",
-     "median": 5.838,
-     "lower_50": 4.757,
-     "upper_50": 6.852,
-     "lower_90": 3.238,
-     "upper_90": 8.22
+     "median": 5.752,
+     "lower_50": 4.658,
+     "upper_50": 6.841,
+     "lower_90": 3.181,
+     "upper_90": 8.332
     },
     {
      "date": "2029-04-01",
-     "median": 5.724,
-     "lower_50": 4.617,
-     "upper_50": 6.769,
-     "lower_90": 3.165,
-     "upper_90": 8.366
+     "median": 5.785,
+     "lower_50": 4.731,
+     "upper_50": 6.827,
+     "lower_90": 3.265,
+     "upper_90": 8.299
     },
     {
      "date": "2029-07-01",
-     "median": 5.704,
-     "lower_50": 4.624,
-     "upper_50": 6.747,
-     "lower_90": 3.128,
-     "upper_90": 8.245
+     "median": 5.665,
+     "lower_50": 4.614,
+     "upper_50": 6.677,
+     "lower_90": 3.114,
+     "upper_90": 8.349
     }
    ]
   },
@@ -1168,99 +1168,99 @@
    "forecast": [
     {
      "date": "2026-10-01",
-     "median": 1.837,
-     "lower_50": 1.359,
-     "upper_50": 2.314,
-     "lower_90": 0.671,
-     "upper_90": 3.02
+     "median": 1.827,
+     "lower_50": 1.348,
+     "upper_50": 2.293,
+     "lower_90": 0.722,
+     "upper_90": 2.92
     },
     {
      "date": "2027-01-01",
-     "median": 2.054,
-     "lower_50": 1.387,
-     "upper_50": 2.705,
-     "lower_90": 0.204,
-     "upper_90": 3.715
+     "median": 2.033,
+     "lower_50": 1.364,
+     "upper_50": 2.684,
+     "lower_90": 0.34,
+     "upper_90": 3.682
     },
     {
      "date": "2027-04-01",
-     "median": 2.224,
-     "lower_50": 1.471,
-     "upper_50": 2.955,
-     "lower_90": 0.24,
-     "upper_90": 4.181
+     "median": 2.262,
+     "lower_50": 1.577,
+     "upper_50": 2.987,
+     "lower_90": 0.488,
+     "upper_90": 4.147
     },
     {
      "date": "2027-07-01",
-     "median": 2.307,
-     "lower_50": 1.592,
-     "upper_50": 3.033,
-     "lower_90": 0.328,
-     "upper_90": 4.424
+     "median": 2.318,
+     "lower_50": 1.624,
+     "upper_50": 3.123,
+     "lower_90": 0.442,
+     "upper_90": 4.536
     },
     {
      "date": "2027-10-01",
-     "median": 2.362,
-     "lower_50": 1.612,
-     "upper_50": 3.153,
-     "lower_90": 0.44,
-     "upper_90": 4.414
+     "median": 2.376,
+     "lower_50": 1.596,
+     "upper_50": 3.138,
+     "lower_90": 0.463,
+     "upper_90": 4.575
     },
     {
      "date": "2028-01-01",
-     "median": 2.382,
-     "lower_50": 1.643,
-     "upper_50": 3.202,
-     "lower_90": 0.496,
-     "upper_90": 4.528
+     "median": 2.367,
+     "lower_50": 1.597,
+     "upper_50": 3.225,
+     "lower_90": 0.514,
+     "upper_90": 4.517
     },
     {
      "date": "2028-04-01",
-     "median": 2.395,
-     "lower_50": 1.58,
-     "upper_50": 3.232,
-     "lower_90": 0.407,
-     "upper_90": 4.657
+     "median": 2.411,
+     "lower_50": 1.628,
+     "upper_50": 3.199,
+     "lower_90": 0.5,
+     "upper_90": 4.659
     },
     {
      "date": "2028-07-01",
-     "median": 2.453,
-     "lower_50": 1.626,
-     "upper_50": 3.299,
-     "lower_90": 0.534,
-     "upper_90": 4.696
+     "median": 2.392,
+     "lower_50": 1.647,
+     "upper_50": 3.222,
+     "lower_90": 0.494,
+     "upper_90": 4.631
     },
     {
      "date": "2028-10-01",
-     "median": 2.495,
-     "lower_50": 1.663,
-     "upper_50": 3.326,
-     "lower_90": 0.521,
-     "upper_90": 4.778
+     "median": 2.433,
+     "lower_50": 1.653,
+     "upper_50": 3.224,
+     "lower_90": 0.494,
+     "upper_90": 4.63
     },
     {
      "date": "2029-01-01",
-     "median": 2.479,
-     "lower_50": 1.756,
-     "upper_50": 3.344,
-     "lower_90": 0.529,
-     "upper_90": 4.711
+     "median": 2.478,
+     "lower_50": 1.731,
+     "upper_50": 3.325,
+     "lower_90": 0.633,
+     "upper_90": 4.643
     },
     {
      "date": "2029-04-01",
-     "median": 2.532,
-     "lower_50": 1.761,
-     "upper_50": 3.332,
-     "lower_90": 0.634,
-     "upper_90": 4.671
+     "median": 2.49,
+     "lower_50": 1.712,
+     "upper_50": 3.408,
+     "lower_90": 0.646,
+     "upper_90": 4.811
     },
     {
      "date": "2029-07-01",
-     "median": 2.533,
+     "median": 2.582,
      "lower_50": 1.757,
-     "upper_50": 3.368,
-     "lower_90": 0.616,
-     "upper_90": 4.753
+     "upper_50": 3.525,
+     "lower_90": 0.693,
+     "upper_90": 4.882
     }
    ]
   },
@@ -1370,99 +1370,99 @@
    "forecast": [
     {
      "date": "2026-10-01",
-     "median": 2.328,
-     "lower_50": 1.865,
-     "upper_50": 2.815,
-     "lower_90": 1.167,
-     "upper_90": 3.49
+     "median": 2.324,
+     "lower_50": 1.889,
+     "upper_50": 2.826,
+     "lower_90": 1.166,
+     "upper_90": 3.501
     },
     {
      "date": "2027-01-01",
-     "median": 2.451,
-     "lower_50": 1.838,
-     "upper_50": 3.154,
-     "lower_90": 0.892,
-     "upper_90": 4.287
+     "median": 2.499,
+     "lower_50": 1.856,
+     "upper_50": 3.198,
+     "lower_90": 0.922,
+     "upper_90": 4.174
     },
     {
      "date": "2027-04-01",
-     "median": 2.548,
-     "lower_50": 1.832,
-     "upper_50": 3.332,
-     "lower_90": 0.818,
-     "upper_90": 4.678
+     "median": 2.64,
+     "lower_50": 1.934,
+     "upper_50": 3.347,
+     "lower_90": 0.873,
+     "upper_90": 4.626
     },
     {
      "date": "2027-07-01",
-     "median": 2.636,
-     "lower_50": 1.903,
-     "upper_50": 3.454,
-     "lower_90": 0.828,
-     "upper_90": 4.785
+     "median": 2.675,
+     "lower_50": 1.954,
+     "upper_50": 3.463,
+     "lower_90": 0.817,
+     "upper_90": 4.701
     },
     {
      "date": "2027-10-01",
-     "median": 2.632,
-     "lower_50": 1.955,
-     "upper_50": 3.456,
-     "lower_90": 0.934,
-     "upper_90": 4.77
+     "median": 2.618,
+     "lower_50": 1.873,
+     "upper_50": 3.414,
+     "lower_90": 0.852,
+     "upper_90": 4.794
     },
     {
      "date": "2028-01-01",
-     "median": 2.602,
-     "lower_50": 1.894,
-     "upper_50": 3.427,
-     "lower_90": 0.806,
-     "upper_90": 4.781
+     "median": 2.535,
+     "lower_50": 1.842,
+     "upper_50": 3.347,
+     "lower_90": 0.833,
+     "upper_90": 4.724
     },
     {
      "date": "2028-04-01",
-     "median": 2.577,
-     "lower_50": 1.873,
-     "upper_50": 3.409,
-     "lower_90": 0.787,
-     "upper_90": 4.758
+     "median": 2.537,
+     "lower_50": 1.791,
+     "upper_50": 3.337,
+     "lower_90": 0.743,
+     "upper_90": 4.673
     },
     {
      "date": "2028-07-01",
-     "median": 2.548,
-     "lower_50": 1.827,
-     "upper_50": 3.351,
-     "lower_90": 0.806,
-     "upper_90": 4.79
+     "median": 2.525,
+     "lower_50": 1.804,
+     "upper_50": 3.278,
+     "lower_90": 0.664,
+     "upper_90": 4.681
     },
     {
      "date": "2028-10-01",
-     "median": 2.523,
-     "lower_50": 1.843,
-     "upper_50": 3.344,
-     "lower_90": 0.803,
-     "upper_90": 4.782
+     "median": 2.526,
+     "lower_50": 1.764,
+     "upper_50": 3.33,
+     "lower_90": 0.738,
+     "upper_90": 4.714
     },
     {
      "date": "2029-01-01",
-     "median": 2.62,
-     "lower_50": 1.88,
-     "upper_50": 3.442,
-     "lower_90": 0.779,
-     "upper_90": 4.732
+     "median": 2.565,
+     "lower_50": 1.833,
+     "upper_50": 3.349,
+     "lower_90": 0.79,
+     "upper_90": 4.691
     },
     {
      "date": "2029-04-01",
-     "median": 2.592,
-     "lower_50": 1.864,
-     "upper_50": 3.465,
-     "lower_90": 0.761,
-     "upper_90": 4.808
+     "median": 2.607,
+     "lower_50": 1.857,
+     "upper_50": 3.406,
+     "lower_90": 0.725,
+     "upper_90": 4.749
     },
     {
      "date": "2029-07-01",
-     "median": 2.663,
-     "lower_50": 1.942,
-     "upper_50": 3.423,
-     "lower_90": 0.872,
-     "upper_90": 4.782
+     "median": 2.629,
+     "lower_50": 1.885,
+     "upper_50": 3.479,
+     "lower_90": 0.815,
+     "upper_90": 4.886
     }
    ]
   },
@@ -1572,99 +1572,99 @@
    "forecast": [
     {
      "date": "2026-10-01",
-     "median": 24.173,
-     "lower_50": 23.961,
-     "upper_50": 24.396,
-     "lower_90": 23.662,
-     "upper_90": 24.679
+     "median": 24.159,
+     "lower_50": 23.953,
+     "upper_50": 24.36,
+     "lower_90": 23.636,
+     "upper_90": 24.664
     },
     {
      "date": "2027-01-01",
-     "median": 24.094,
-     "lower_50": 23.793,
-     "upper_50": 24.395,
-     "lower_90": 23.358,
-     "upper_90": 24.839
+     "median": 24.096,
+     "lower_50": 23.771,
+     "upper_50": 24.386,
+     "lower_90": 23.378,
+     "upper_90": 24.82
     },
     {
      "date": "2027-04-01",
-     "median": 24.019,
-     "lower_50": 23.671,
-     "upper_50": 24.411,
-     "lower_90": 23.099,
-     "upper_90": 24.932
+     "median": 24.007,
+     "lower_50": 23.628,
+     "upper_50": 24.39,
+     "lower_90": 23.118,
+     "upper_90": 24.92
     },
     {
      "date": "2027-07-01",
-     "median": 23.958,
-     "lower_50": 23.546,
-     "upper_50": 24.411,
-     "lower_90": 22.943,
-     "upper_90": 24.983
+     "median": 23.94,
+     "lower_50": 23.498,
+     "upper_50": 24.386,
+     "lower_90": 22.937,
+     "upper_90": 25.031
     },
     {
      "date": "2027-10-01",
-     "median": 23.891,
-     "lower_50": 23.44,
-     "upper_50": 24.372,
-     "lower_90": 22.724,
-     "upper_90": 25.086
+     "median": 23.868,
+     "lower_50": 23.372,
+     "upper_50": 24.368,
+     "lower_90": 22.77,
+     "upper_90": 25.089
     },
     {
      "date": "2028-01-01",
-     "median": 23.851,
-     "lower_50": 23.315,
-     "upper_50": 24.338,
-     "lower_90": 22.627,
-     "upper_90": 25.101
+     "median": 23.794,
+     "lower_50": 23.293,
+     "upper_50": 24.355,
+     "lower_90": 22.538,
+     "upper_90": 25.095
     },
     {
      "date": "2028-04-01",
-     "median": 23.758,
-     "lower_50": 23.221,
-     "upper_50": 24.302,
-     "lower_90": 22.433,
-     "upper_90": 25.05
+     "median": 23.726,
+     "lower_50": 23.18,
+     "upper_50": 24.307,
+     "lower_90": 22.381,
+     "upper_90": 25.116
     },
     {
      "date": "2028-07-01",
-     "median": 23.712,
-     "lower_50": 23.124,
-     "upper_50": 24.277,
-     "lower_90": 22.242,
-     "upper_90": 25.112
+     "median": 23.674,
+     "lower_50": 23.111,
+     "upper_50": 24.312,
+     "lower_90": 22.222,
+     "upper_90": 25.141
     },
     {
      "date": "2028-10-01",
-     "median": 23.632,
-     "lower_50": 23.005,
-     "upper_50": 24.258,
-     "lower_90": 22.067,
-     "upper_90": 25.193
+     "median": 23.622,
+     "lower_50": 22.988,
+     "upper_50": 24.255,
+     "lower_90": 22.076,
+     "upper_90": 25.166
     },
     {
      "date": "2029-01-01",
-     "median": 23.566,
-     "lower_50": 22.932,
-     "upper_50": 24.213,
-     "lower_90": 21.921,
-     "upper_90": 25.17
+     "median": 23.572,
+     "lower_50": 22.878,
+     "upper_50": 24.226,
+     "lower_90": 21.962,
+     "upper_90": 25.231
     },
     {
      "date": "2029-04-01",
-     "median": 23.529,
-     "lower_50": 22.775,
-     "upper_50": 24.174,
-     "lower_90": 21.808,
-     "upper_90": 25.227
+     "median": 23.492,
+     "lower_50": 22.779,
+     "upper_50": 24.194,
+     "lower_90": 21.812,
+     "upper_90": 25.21
     },
     {
      "date": "2029-07-01",
-     "median": 23.441,
-     "lower_50": 22.664,
-     "upper_50": 24.15,
-     "lower_90": 21.694,
-     "upper_90": 25.213
+     "median": 23.414,
+     "lower_50": 22.732,
+     "upper_50": 24.174,
+     "lower_90": 21.663,
+     "upper_90": 25.208
     }
    ]
   },
@@ -1774,99 +1774,99 @@
    "forecast": [
     {
      "date": "2026-10-01",
-     "median": 1.032,
-     "lower_50": 1.007,
-     "upper_50": 1.057,
-     "lower_90": 0.971,
+     "median": 1.034,
+     "lower_50": 1.009,
+     "upper_50": 1.06,
+     "lower_90": 0.976,
      "upper_90": 1.092
     },
     {
      "date": "2027-01-01",
-     "median": 1.022,
-     "lower_50": 0.986,
-     "upper_50": 1.058,
-     "lower_90": 0.939,
-     "upper_90": 1.112
+     "median": 1.026,
+     "lower_50": 0.99,
+     "upper_50": 1.063,
+     "lower_90": 0.942,
+     "upper_90": 1.11
     },
     {
      "date": "2027-04-01",
-     "median": 1.015,
-     "lower_50": 0.973,
-     "upper_50": 1.059,
-     "lower_90": 0.912,
-     "upper_90": 1.121
+     "median": 1.018,
+     "lower_50": 0.976,
+     "upper_50": 1.062,
+     "lower_90": 0.916,
+     "upper_90": 1.124
     },
     {
      "date": "2027-07-01",
-     "median": 1.008,
+     "median": 1.012,
      "lower_50": 0.962,
-     "upper_50": 1.056,
-     "lower_90": 0.887,
-     "upper_90": 1.127
+     "upper_50": 1.061,
+     "lower_90": 0.894,
+     "upper_90": 1.128
     },
     {
      "date": "2027-10-01",
-     "median": 1.002,
-     "lower_50": 0.945,
+     "median": 1.008,
+     "lower_50": 0.948,
      "upper_50": 1.058,
-     "lower_90": 0.872,
-     "upper_90": 1.139
+     "lower_90": 0.865,
+     "upper_90": 1.143
     },
     {
      "date": "2028-01-01",
-     "median": 0.993,
+     "median": 0.998,
      "lower_50": 0.935,
-     "upper_50": 1.057,
-     "lower_90": 0.853,
-     "upper_90": 1.142
+     "upper_50": 1.059,
+     "lower_90": 0.844,
+     "upper_90": 1.144
     },
     {
      "date": "2028-04-01",
-     "median": 0.987,
-     "lower_50": 0.925,
-     "upper_50": 1.057,
-     "lower_90": 0.836,
+     "median": 0.989,
+     "lower_50": 0.926,
+     "upper_50": 1.055,
+     "lower_90": 0.83,
      "upper_90": 1.147
     },
     {
      "date": "2028-07-01",
-     "median": 0.982,
+     "median": 0.98,
      "lower_50": 0.914,
-     "upper_50": 1.054,
-     "lower_90": 0.815,
-     "upper_90": 1.154
+     "upper_50": 1.049,
+     "lower_90": 0.821,
+     "upper_90": 1.156
     },
     {
      "date": "2028-10-01",
-     "median": 0.976,
-     "lower_50": 0.903,
-     "upper_50": 1.049,
-     "lower_90": 0.799,
-     "upper_90": 1.159
+     "median": 0.975,
+     "lower_50": 0.901,
+     "upper_50": 1.046,
+     "lower_90": 0.801,
+     "upper_90": 1.161
     },
     {
      "date": "2029-01-01",
-     "median": 0.965,
-     "lower_50": 0.889,
-     "upper_50": 1.05,
-     "lower_90": 0.785,
-     "upper_90": 1.153
+     "median": 0.964,
+     "lower_50": 0.891,
+     "upper_50": 1.045,
+     "lower_90": 0.782,
+     "upper_90": 1.167
     },
     {
      "date": "2029-04-01",
-     "median": 0.956,
-     "lower_50": 0.878,
-     "upper_50": 1.047,
-     "lower_90": 0.772,
-     "upper_90": 1.154
+     "median": 0.963,
+     "lower_50": 0.877,
+     "upper_50": 1.041,
+     "lower_90": 0.773,
+     "upper_90": 1.165
     },
     {
      "date": "2029-07-01",
-     "median": 0.949,
-     "lower_50": 0.866,
-     "upper_50": 1.043,
-     "lower_90": 0.749,
-     "upper_90": 1.163
+     "median": 0.952,
+     "lower_50": 0.868,
+     "upper_50": 1.036,
+     "lower_90": 0.753,
+     "upper_90": 1.173
     }
    ]
   },
@@ -2009,7 +2009,7 @@
     {
      "date": "2027-10-01",
      "median": 3.75,
-     "lower_50": 3.75,
+     "lower_50": 3.5,
      "upper_50": 4.0,
      "lower_90": 3.5,
      "upper_90": 4.0
@@ -2059,7 +2059,7 @@
      "median": 3.25,
      "lower_50": 3.0,
      "upper_50": 3.25,
-     "lower_90": 3.0,
+     "lower_90": 2.75,
      "upper_90": 3.5
     },
     {
@@ -2178,99 +2178,99 @@
    "forecast": [
     {
      "date": "2026-10-01",
-     "median": 3.893,
-     "lower_50": 3.761,
-     "upper_50": 4.024,
-     "lower_90": 3.564,
-     "upper_90": 4.215
+     "median": 3.902,
+     "lower_50": 3.766,
+     "upper_50": 4.03,
+     "lower_90": 3.572,
+     "upper_90": 4.245
     },
     {
      "date": "2027-01-01",
-     "median": 3.929,
-     "lower_50": 3.773,
-     "upper_50": 4.096,
-     "lower_90": 3.528,
-     "upper_90": 4.318
+     "median": 3.926,
+     "lower_50": 3.769,
+     "upper_50": 4.101,
+     "lower_90": 3.53,
+     "upper_90": 4.323
     },
     {
      "date": "2027-04-01",
-     "median": 3.966,
-     "lower_50": 3.792,
-     "upper_50": 4.134,
-     "lower_90": 3.537,
-     "upper_90": 4.379
+     "median": 3.957,
+     "lower_50": 3.783,
+     "upper_50": 4.132,
+     "lower_90": 3.519,
+     "upper_90": 4.366
     },
     {
      "date": "2027-07-01",
-     "median": 3.984,
-     "lower_50": 3.805,
-     "upper_50": 4.159,
-     "lower_90": 3.528,
-     "upper_90": 4.418
+     "median": 3.97,
+     "lower_50": 3.78,
+     "upper_50": 4.147,
+     "lower_90": 3.53,
+     "upper_90": 4.412
     },
     {
      "date": "2027-10-01",
-     "median": 3.912,
-     "lower_50": 3.722,
-     "upper_50": 4.097,
-     "lower_90": 3.48,
-     "upper_90": 4.368
+     "median": 3.909,
+     "lower_50": 3.717,
+     "upper_50": 4.091,
+     "lower_90": 3.451,
+     "upper_90": 4.353
     },
     {
      "date": "2028-01-01",
-     "median": 3.856,
+     "median": 3.863,
      "lower_50": 3.67,
-     "upper_50": 4.051,
-     "lower_90": 3.412,
-     "upper_90": 4.321
+     "upper_50": 4.054,
+     "lower_90": 3.414,
+     "upper_90": 4.323
     },
     {
      "date": "2028-04-01",
-     "median": 3.768,
-     "lower_50": 3.58,
-     "upper_50": 3.947,
-     "lower_90": 3.333,
-     "upper_90": 4.217
+     "median": 3.764,
+     "lower_50": 3.588,
+     "upper_50": 3.957,
+     "lower_90": 3.3,
+     "upper_90": 4.214
     },
     {
      "date": "2028-07-01",
-     "median": 3.678,
-     "lower_50": 3.495,
-     "upper_50": 3.883,
-     "lower_90": 3.235,
-     "upper_90": 4.158
+     "median": 3.682,
+     "lower_50": 3.492,
+     "upper_50": 3.879,
+     "lower_90": 3.256,
+     "upper_90": 4.15
     },
     {
      "date": "2028-10-01",
-     "median": 3.632,
+     "median": 3.621,
      "lower_50": 3.453,
-     "upper_50": 3.818,
-     "lower_90": 3.175,
-     "upper_90": 4.1
+     "upper_50": 3.821,
+     "lower_90": 3.211,
+     "upper_90": 4.094
     },
     {
      "date": "2029-01-01",
-     "median": 3.521,
-     "lower_50": 3.344,
-     "upper_50": 3.713,
-     "lower_90": 3.071,
-     "upper_90": 3.972
+     "median": 3.523,
+     "lower_50": 3.338,
+     "upper_50": 3.701,
+     "lower_90": 3.073,
+     "upper_90": 3.959
     },
     {
      "date": "2029-04-01",
      "median": 3.445,
-     "lower_50": 3.26,
-     "upper_50": 3.637,
-     "lower_90": 3.015,
-     "upper_90": 3.904
+     "lower_50": 3.255,
+     "upper_50": 3.628,
+     "lower_90": 2.989,
+     "upper_90": 3.88
     },
     {
      "date": "2029-07-01",
-     "median": 3.334,
-     "lower_50": 3.142,
-     "upper_50": 3.504,
-     "lower_90": 2.869,
-     "upper_90": 3.773
+     "median": 3.321,
+     "lower_50": 3.145,
+     "upper_50": 3.505,
+     "lower_90": 2.864,
+     "upper_90": 3.774
     }
    ]
   },
@@ -2380,99 +2380,99 @@
    "forecast": [
     {
      "date": "2026-10-01",
-     "median": 4.061,
-     "lower_50": 3.931,
-     "upper_50": 4.196,
-     "lower_90": 3.733,
-     "upper_90": 4.397
+     "median": 4.074,
+     "lower_50": 3.932,
+     "upper_50": 4.209,
+     "lower_90": 3.721,
+     "upper_90": 4.392
     },
     {
      "date": "2027-01-01",
      "median": 4.045,
-     "lower_50": 3.875,
-     "upper_50": 4.209,
-     "lower_90": 3.642,
-     "upper_90": 4.459
+     "lower_50": 3.878,
+     "upper_50": 4.218,
+     "lower_90": 3.623,
+     "upper_90": 4.447
     },
     {
      "date": "2027-04-01",
-     "median": 4.039,
-     "lower_50": 3.849,
-     "upper_50": 4.207,
-     "lower_90": 3.593,
-     "upper_90": 4.46
+     "median": 4.035,
+     "lower_50": 3.852,
+     "upper_50": 4.202,
+     "lower_90": 3.6,
+     "upper_90": 4.481
     },
     {
      "date": "2027-07-01",
-     "median": 4.023,
-     "lower_50": 3.827,
-     "upper_50": 4.2,
+     "median": 4.02,
+     "lower_50": 3.837,
+     "upper_50": 4.207,
      "lower_90": 3.575,
-     "upper_90": 4.448
+     "upper_90": 4.501
     },
     {
      "date": "2027-10-01",
-     "median": 3.929,
-     "lower_50": 3.744,
-     "upper_50": 4.118,
-     "lower_90": 3.471,
-     "upper_90": 4.38
+     "median": 3.937,
+     "lower_50": 3.748,
+     "upper_50": 4.126,
+     "lower_90": 3.477,
+     "upper_90": 4.404
     },
     {
      "date": "2028-01-01",
-     "median": 3.871,
-     "lower_50": 3.686,
-     "upper_50": 4.047,
-     "lower_90": 3.424,
-     "upper_90": 4.321
+     "median": 3.882,
+     "lower_50": 3.68,
+     "upper_50": 4.056,
+     "lower_90": 3.409,
+     "upper_90": 4.328
     },
     {
      "date": "2028-04-01",
-     "median": 3.758,
-     "lower_50": 3.567,
-     "upper_50": 3.943,
-     "lower_90": 3.321,
-     "upper_90": 4.198
+     "median": 3.76,
+     "lower_50": 3.573,
+     "upper_50": 3.94,
+     "lower_90": 3.272,
+     "upper_90": 4.226
     },
     {
      "date": "2028-07-01",
-     "median": 3.667,
-     "lower_50": 3.488,
-     "upper_50": 3.859,
-     "lower_90": 3.222,
-     "upper_90": 4.12
+     "median": 3.666,
+     "lower_50": 3.478,
+     "upper_50": 3.867,
+     "lower_90": 3.215,
+     "upper_90": 4.127
     },
     {
      "date": "2028-10-01",
-     "median": 3.607,
-     "lower_50": 3.416,
-     "upper_50": 3.796,
-     "lower_90": 3.16,
-     "upper_90": 4.062
+     "median": 3.609,
+     "lower_50": 3.409,
+     "upper_50": 3.804,
+     "lower_90": 3.143,
+     "upper_90": 4.07
     },
     {
      "date": "2029-01-01",
-     "median": 3.49,
-     "lower_50": 3.302,
-     "upper_50": 3.682,
-     "lower_90": 3.028,
-     "upper_90": 3.972
+     "median": 3.503,
+     "lower_50": 3.301,
+     "upper_50": 3.688,
+     "lower_90": 3.031,
+     "upper_90": 3.948
     },
     {
      "date": "2029-04-01",
-     "median": 3.418,
-     "lower_50": 3.234,
-     "upper_50": 3.598,
-     "lower_90": 2.947,
-     "upper_90": 3.885
+     "median": 3.431,
+     "lower_50": 3.232,
+     "upper_50": 3.616,
+     "lower_90": 2.959,
+     "upper_90": 3.888
     },
     {
      "date": "2029-07-01",
-     "median": 3.287,
-     "lower_50": 3.103,
-     "upper_50": 3.469,
-     "lower_90": 2.847,
-     "upper_90": 3.739
+     "median": 3.303,
+     "lower_50": 3.11,
+     "upper_50": 3.497,
+     "lower_90": 2.846,
+     "upper_90": 3.767
     }
    ]
   },
@@ -2582,128 +2582,128 @@
    "forecast": [
     {
      "date": "2026-10-01",
-     "median": 3.087,
-     "lower_50": 3.044,
-     "upper_50": 3.131,
-     "lower_90": 2.977,
-     "upper_90": 3.197
+     "median": 3.086,
+     "lower_50": 3.043,
+     "upper_50": 3.132,
+     "lower_90": 2.981,
+     "upper_90": 3.196
     },
     {
      "date": "2027-01-01",
-     "median": 3.07,
-     "lower_50": 3.015,
-     "upper_50": 3.129,
-     "lower_90": 2.93,
-     "upper_90": 3.213
+     "median": 3.073,
+     "lower_50": 3.016,
+     "upper_50": 3.126,
+     "lower_90": 2.939,
+     "upper_90": 3.205
     },
     {
      "date": "2027-04-01",
-     "median": 3.055,
-     "lower_50": 2.99,
-     "upper_50": 3.116,
-     "lower_90": 2.897,
-     "upper_90": 3.209
+     "median": 3.057,
+     "lower_50": 2.993,
+     "upper_50": 3.118,
+     "lower_90": 2.911,
+     "upper_90": 3.203
     },
     {
      "date": "2027-07-01",
-     "median": 3.039,
-     "lower_50": 2.966,
-     "upper_50": 3.104,
-     "lower_90": 2.866,
+     "median": 3.04,
+     "lower_50": 2.977,
+     "upper_50": 3.103,
+     "lower_90": 2.883,
      "upper_90": 3.201
     },
     {
      "date": "2027-10-01",
-     "median": 3.017,
-     "lower_50": 2.95,
-     "upper_50": 3.088,
-     "lower_90": 2.843,
-     "upper_90": 3.187
+     "median": 3.021,
+     "lower_50": 2.951,
+     "upper_50": 3.092,
+     "lower_90": 2.856,
+     "upper_90": 3.193
     },
     {
      "date": "2028-01-01",
-     "median": 3.004,
-     "lower_50": 2.928,
-     "upper_50": 3.077,
-     "lower_90": 2.834,
-     "upper_90": 3.175
+     "median": 3.005,
+     "lower_50": 2.93,
+     "upper_50": 3.075,
+     "lower_90": 2.836,
+     "upper_90": 3.181
     },
     {
      "date": "2028-04-01",
-     "median": 2.983,
-     "lower_50": 2.914,
-     "upper_50": 3.058,
-     "lower_90": 2.81,
+     "median": 2.984,
+     "lower_50": 2.91,
+     "upper_50": 3.061,
+     "lower_90": 2.806,
      "upper_90": 3.157
     },
     {
      "date": "2028-07-01",
-     "median": 2.97,
-     "lower_50": 2.898,
-     "upper_50": 3.044,
-     "lower_90": 2.791,
-     "upper_90": 3.15
+     "median": 2.969,
+     "lower_50": 2.899,
+     "upper_50": 3.041,
+     "lower_90": 2.8,
+     "upper_90": 3.142
     },
     {
      "date": "2028-10-01",
-     "median": 2.957,
-     "lower_50": 2.887,
-     "upper_50": 3.034,
-     "lower_90": 2.78,
-     "upper_90": 3.136
+     "median": 2.96,
+     "lower_50": 2.888,
+     "upper_50": 3.027,
+     "lower_90": 2.784,
+     "upper_90": 3.127
     },
     {
      "date": "2029-01-01",
-     "median": 2.952,
-     "lower_50": 2.877,
-     "upper_50": 3.026,
-     "lower_90": 2.781,
-     "upper_90": 3.136
+     "median": 2.947,
+     "lower_50": 2.875,
+     "upper_50": 3.02,
+     "lower_90": 2.772,
+     "upper_90": 3.12
     },
     {
      "date": "2029-04-01",
-     "median": 2.95,
-     "lower_50": 2.876,
+     "median": 2.94,
+     "lower_50": 2.872,
      "upper_50": 3.018,
-     "lower_90": 2.766,
-     "upper_90": 3.128
+     "lower_90": 2.764,
+     "upper_90": 3.118
     },
     {
      "date": "2029-07-01",
-     "median": 2.937,
-     "lower_50": 2.859,
+     "median": 2.936,
+     "lower_50": 2.861,
      "upper_50": 3.008,
-     "lower_90": 2.744,
-     "upper_90": 3.108
+     "lower_90": 2.76,
+     "upper_90": 3.117
     }
    ]
   }
  },
  "decomposition": {
   "base": {
-   "4": 2.3967365968170355,
-   "8": 2.3842462329175427
+   "4": 2.3939777767437054,
+   "8": 2.374048971740694
   },
   "channels": {
    "Mzdový cost-push": {
-    "4": 0.242,
-    "8": 0.315
+    "4": 0.241,
+    "8": 0.313
    },
    "Kurz (ERPT)": {
-    "4": -0.02,
-    "8": -0.072
+    "4": -0.019,
+    "8": -0.08
    },
    "Měnová politika": {
     "4": -0.08,
-    "8": -0.263
+    "8": -0.261
    },
    "HDP mezera": {
-    "4": -0.011,
-    "8": -0.011
+    "4": -0.014,
+    "8": -0.013
    },
    "Očekávání + jádro": {
-    "4": -0.189,
-    "8": 0.002
+    "4": -0.188,
+    "8": 0.015
    }
   }
  },
@@ -2804,7 +2804,7 @@
      "lower_50": 3.75,
      "upper_50": 4.0,
      "lower_90": 3.5,
-     "upper_90": 4.0
+     "upper_90": 4.25
     },
     {
      "date": "2027-07-01",
@@ -2843,7 +2843,7 @@
      "median": 4.0,
      "lower_50": 3.75,
      "upper_50": 4.0,
-     "lower_90": 3.5,
+     "lower_90": 3.75,
      "upper_90": 4.25
     }
    ]
@@ -2965,7 +2965,7 @@
     {
      "date": "2028-01-01",
      "median": 4.0,
-     "lower_50": 3.75,
+     "lower_50": 4.0,
      "upper_50": 4.0,
      "lower_90": 3.75,
      "upper_90": 4.25
@@ -3129,6 +3129,6 @@
    ]
   }
  ],
- "commentary": "Česká ekonomika zakončila sledované období s mezikvartálním růstem HDP 0.6 % a meziročním růstem 1.6 %. Inflace CPI ČSÚ dosahovala 2.2 % (HICP: 1.7 %) a mzdy rostly 8.3 % meziročně, reálné mzdy byly kladné. Míra nezaměstnanosti se pohybovala na úrovni 3.10 %.\n\nModel signalizuje zpomalení s výhledem HDP QoQ na 0.5 % a YoY na 1.7 % v prvním horizontu. Inflace se od cíle mírně odchýlí směrem vzhůru, na 2.3 % HICP / 2.6 % CPI za čtyři čtvrtletí, vlivem domácích nákladových tlaků (mzdy, nemovitosti a služby). Výhled je podmíněn pokračujícím utahováním nebo stabilizací měnové politiky (repo 3.75 % → 4.00 %; PRIBOR 3M vzroste z 3.85 % na 3.98 %).\n\nMzdový výhled (7.0 % meziročně po čtyřech čtvrtletích) při poklesu nezaměstnanosti na 3.04 % naznačuje, že reálné mzdy zůstanou kladné. Trh práce tak zůstane klíčovým proinflačním faktorem prostřednictvím cost-push kanálu, který model explicitně modeluje.\n\nHlavními riziky jsou vývoj cen energií, tempo dezinflace v eurozóně a dynamika mzdových dohod ve veřejném sektoru. Devizový výhled: EUR/CZK 24.23 → 23.96 CZK (posílení koruny); EUR/USD 1.04 → 1.01 USD (oslabení eura). Klíčovým ukazatelem pro příští čtvrtletí bude rozhodnutí ČNB o repo sazbě.",
- "cnb_table": "## Očekávání hlavních inflačních veličin\n\n| Indikátor | Horizont | Hodnota |\n|-----------|----------|---------|\n| Inflace CPI (% YoY) | 1 rok | 2.6 |\n| Inflace CPI (% YoY) | 3 roky | 2.7 |\n| Růst HDP (% YoY) | letošní rok (2026) | 1.8 |\n| Růst HDP (% YoY) | příští rok (2027) | 1.7 |\n| Nominální mzdy (% YoY) | letošní rok (2026) | 7.3 |\n| Nominální mzdy (% YoY) | příští rok (2027) | 6.4 |\n| CZK/EUR (kurz) | 1 měsíc | 24.21 |\n| CZK/EUR (kurz) | 1 rok | 23.96 |\n| 2T repo sazba (% p.a.) | 1 měsíc | 4.00 |\n| 2T repo sazba (% p.a.) | 1 rok | 4.00 |\n| 12M PRIBOR (% p.a.) | 1 měsíc | 4.06 |\n| 12M PRIBOR (% p.a.) | 1 rok | 4.02 |\n| 5Y IRS (% p.a.) | 1 měsíc | 4.10 |\n| 5Y IRS (% p.a.) | 1 rok | 4.10 |\n| 10Y IRS (% p.a.) | 1 měsíc | 4.70 |\n| 10Y IRS (% p.a.) | 1 rok | 4.70 |\n\n> 12M PRIBOR: tržní fixing ČNB. 5Y/10Y IRS = tržní výnos státních dluhopisů + swapový spread (výnos z FRED / ručního vstupu v panelu); prognóza 1Y podle repo cyklu.\n\n> **Ukotvenost:** tříletá inflace 2.7 % je o +0.7 pp nad cílem (riziko de-ukotvení)."
+ "commentary": "Česká ekonomika zakončila sledované období s mezikvartálním růstem HDP 0.6 % a meziročním růstem 1.6 %. Inflace CPI ČSÚ dosahovala 2.2 % (HICP: 1.7 %) a mzdy rostly 8.3 % meziročně, reálné mzdy byly kladné. Míra nezaměstnanosti se pohybovala na úrovni 3.10 %.\n\nModel signalizuje zpomalení s výhledem HDP QoQ na 0.4 % a YoY na 1.6 % v prvním horizontu. Inflace se od cíle mírně odchýlí směrem vzhůru, na 2.3 % HICP / 2.7 % CPI za čtyři čtvrtletí, vlivem domácích nákladových tlaků (mzdy, nemovitosti a služby). Výhled je podmíněn pokračujícím utahováním nebo stabilizací měnové politiky (repo 3.75 % → 4.00 %; PRIBOR 3M vzroste z 3.85 % na 3.97 %).\n\nMzdový výhled (7.0 % meziročně po čtyřech čtvrtletích) při poklesu nezaměstnanosti na 3.04 % naznačuje, že reálné mzdy zůstanou kladné. Trh práce tak zůstane klíčovým proinflačním faktorem prostřednictvím cost-push kanálu, který model explicitně modeluje.\n\nHlavními riziky jsou vývoj cen energií, tempo dezinflace v eurozóně a dynamika mzdových dohod ve veřejném sektoru. Devizový výhled: EUR/CZK 24.23 → 23.94 CZK (posílení koruny); EUR/USD 1.04 → 1.01 USD (oslabení eura). Klíčovým ukazatelem pro příští čtvrtletí bude rozhodnutí ČNB o repo sazbě.",
+ "cnb_table": "## Očekávání hlavních inflačních veličin\n\n| Indikátor | Horizont | Hodnota |\n|-----------|----------|---------|\n| Inflace CPI (% YoY) | 1 rok | 2.7 |\n| Inflace CPI (% YoY) | 3 roky | 2.6 |\n| Růst HDP (% YoY) | letošní rok (2026) | 1.8 |\n| Růst HDP (% YoY) | příští rok (2027) | 1.7 |\n| Nominální mzdy (% YoY) | letošní rok (2026) | 7.3 |\n| Nominální mzdy (% YoY) | příští rok (2027) | 6.4 |\n| CZK/EUR (kurz) | 1 měsíc | 24.20 |\n| CZK/EUR (kurz) | 1 rok | 23.94 |\n| 2T repo sazba (% p.a.) | 1 měsíc | 4.00 |\n| 2T repo sazba (% p.a.) | 1 rok | 4.00 |\n| 12M PRIBOR (% p.a.) | 1 měsíc | 4.07 |\n| 12M PRIBOR (% p.a.) | 1 rok | 4.02 |\n| 5Y IRS (% p.a.) | 1 měsíc | 4.10 |\n| 5Y IRS (% p.a.) | 1 rok | 4.10 |\n| 10Y IRS (% p.a.) | 1 měsíc | 4.70 |\n| 10Y IRS (% p.a.) | 1 rok | 4.70 |\n\n> 12M PRIBOR: tržní fixing ČNB. 5Y/10Y IRS = tržní výnos státních dluhopisů + swapový spread (výnos z FRED / ručního vstupu v panelu); prognóza 1Y podle repo cyklu.\n\n> **Ukotvenost:** tříletá inflace 2.6 % je o +0.6 pp nad cílem (riziko de-ukotvení)."
 }
